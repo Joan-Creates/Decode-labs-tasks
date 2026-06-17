@@ -18,7 +18,6 @@ Deliverables
 Tools Used
 
 * Figma
-* Canva
 
 Author
 
